@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>On Mind — Main</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.min.css" />
+  <script src="theme-boot.js"></script>
+  <script src="font-boot.js"></script>
+  <link rel="stylesheet" href="css/illustrations.css">
+  <script defer src="js/illustrations.js"></script>
+</head>
+<body>
+<div id="illustration"><img id="illustration-img" alt="" hidden></div>
+
+  <header class="topbar">
+  <span id="runStatus" class="run-status" aria-live="polite"></span>
+    
+    <nav class="nav">
+      <button class="mini" data-go="F1">Ф1</button>
+      <button class="mini" data-go="F2">Ф2</button>
+      <button class="mini" data-go="F3">Ф3</button>
+      <button class="mini" data-go="F4">Ф4</button>
+    </nav>
+    <a class="home" href="index.html" aria-label="На интро">Назад</a></header>
+
+  <main class="layout">
+    <section class="main" id="main"></section>
+    <aside class="history" aria-label="История">
+      <div class="history-title">История (5)</div>
+      <ul id="historyList" class="history-list"></ul>
+    </aside>
+  </main>
+
+  <footer class="controls">
+    <button id="prevBtn" class="btn">Назад</button>
+<button id="autoBtn" class="btn" aria-pressed="false" data-action="auto-toggle">Авто</button>
+    <button id="resetBtn" class="btn" data-action="reset">Сброс</button>
+    <button id="nextBtn" class="btn btn-primary" data-action="next">Далее</button>
+  </footer>
+
+  <script src="app.min.js"></script>
+  <script src="status-header.js"></script>
+  <script src="remove-cycle.js"></script>
+</body>
+</html>

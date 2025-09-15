@@ -1,0 +1,19 @@
+
+/* Lightweight styling for under-word illustrations */
+#illustration, .illustration {
+  width: 100%;
+  display: grid;
+  place-items: center;
+  margin-top: 16px;
+}
+#illustration-img {
+  max-width: min(280px, 70vw);
+  height: auto;
+  display: block;
+  opacity: 0.98;
+  filter: drop-shadow(0 10px 26px rgba(0,0,0,.25));
+}
+/* Ensure it sits inside the word block */
+#main .illustration {
+  margin-top: clamp(10px, 3.5vw, 18px);
+}
